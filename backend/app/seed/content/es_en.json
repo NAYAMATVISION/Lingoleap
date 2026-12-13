@@ -1,0 +1,925 @@
+{
+ "units": [
+  {
+   "pos": 1,
+   "meta": {
+    "title": "Rookie - Basics",
+    "description": "Nouns, articles, hello and goodbye, I eat and I drink",
+    "theme_color": "#58cc02",
+    "guidebook_md": "Spanish nouns have a gender: el is masculine, la is feminine."
+   },
+   "skills": [
+    {
+     "slug": "basics-1",
+     "pos": 1,
+     "title": "Basics 1",
+     "icon": "apple",
+     "concepts": [
+      {
+       "lemma": "la manzana",
+       "translation": "the apple",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el agua",
+       "translation": "the water",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el pan",
+       "translation": "the bread",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la leche",
+       "translation": "the milk",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el niño",
+       "translation": "the boy",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la niña",
+       "translation": "the girl",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el hombre",
+       "translation": "the man",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la mujer",
+       "translation": "the woman",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "The boy eats bread",
+       "El niño come pan"
+      ],
+      [
+       "The girl drinks milk",
+       "La niña bebe leche"
+      ],
+      [
+       "The man drinks water",
+       "El hombre bebe agua"
+      ],
+      [
+       "The woman eats an apple",
+       "La mujer come una manzana"
+      ],
+      [
+       "I eat bread",
+       "Yo como pan"
+      ],
+      [
+       "I drink water",
+       "Yo bebo agua"
+      ]
+     ]
+    },
+    {
+     "slug": "greetings",
+     "pos": 2,
+     "title": "Greetings",
+     "icon": "hand",
+     "concepts": [
+      {
+       "lemma": "hola",
+       "translation": "hello",
+       "pos": "interj"
+      },
+      {
+       "lemma": "adiós",
+       "translation": "goodbye",
+       "pos": "interj"
+      },
+      {
+       "lemma": "gracias",
+       "translation": "thank you",
+       "pos": "interj"
+      },
+      {
+       "lemma": "por favor",
+       "translation": "please",
+       "pos": "adv"
+      },
+      {
+       "lemma": "buenos días",
+       "translation": "good morning",
+       "pos": "phrase"
+      },
+      {
+       "lemma": "buenas noches",
+       "translation": "good night",
+       "pos": "phrase"
+      },
+      {
+       "lemma": "buenas tardes",
+       "translation": "good afternoon",
+       "pos": "phrase"
+      },
+      {
+       "lemma": "de nada",
+       "translation": "you are welcome",
+       "pos": "phrase"
+      }
+     ],
+     "sentences": [
+      [
+       "Hello good morning",
+       "Hola buenos días"
+      ],
+      [
+       "Thank you very much",
+       "Muchas gracias"
+      ],
+      [
+       "Goodbye good night",
+       "Adiós buenas noches"
+      ],
+      [
+       "Please and thank you",
+       "Por favor y gracias"
+      ],
+      [
+       "Good afternoon thank you",
+       "Buenas tardes gracias"
+      ],
+      [
+       "You are welcome goodbye",
+       "De nada adiós"
+      ]
+     ]
+    },
+    {
+     "slug": "food",
+     "pos": 3,
+     "title": "Food",
+     "icon": "utensils",
+     "concepts": [
+      {
+       "lemma": "el queso",
+       "translation": "the cheese",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el arroz",
+       "translation": "the rice",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la sopa",
+       "translation": "the soup",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el pollo",
+       "translation": "the chicken",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el pescado",
+       "translation": "the fish",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el café",
+       "translation": "the coffee",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el té",
+       "translation": "the tea",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la ensalada",
+       "translation": "the salad",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "I eat chicken",
+       "Yo como pollo"
+      ],
+      [
+       "I drink coffee and tea",
+       "Yo bebo café y té"
+      ],
+      [
+       "He eats fish",
+       "Él come pescado"
+      ],
+      [
+       "We eat rice and cheese",
+       "Nosotros comemos arroz y queso"
+      ],
+      [
+       "The girl eats salad",
+       "La niña come ensalada"
+      ],
+      [
+       "The soup is good",
+       "La sopa es buena"
+      ]
+     ]
+    },
+    {
+     "slug": "people",
+     "pos": 4,
+     "title": "People",
+     "icon": "users",
+     "concepts": [
+      {
+       "lemma": "el amigo",
+       "translation": "the friend",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la amiga",
+       "translation": "the female friend",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la familia",
+       "translation": "the family",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el profesor",
+       "translation": "the teacher",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el médico",
+       "translation": "the doctor",
+       "pos": "noun"
+      },
+      {
+       "lemma": "yo",
+       "translation": "I",
+       "pos": "pron"
+      },
+      {
+       "lemma": "tú",
+       "translation": "you",
+       "pos": "pron"
+      },
+      {
+       "lemma": "nosotros",
+       "translation": "we",
+       "pos": "pron"
+      }
+     ],
+     "sentences": [
+      [
+       "I am your friend",
+       "Yo soy tu amigo"
+      ],
+      [
+       "You are my friend",
+       "Tú eres mi amiga"
+      ],
+      [
+       "We are a family",
+       "Nosotros somos una familia"
+      ],
+      [
+       "The teacher is good",
+       "El profesor es bueno"
+      ],
+      [
+       "The doctor is here",
+       "El médico está aquí"
+      ],
+      [
+       "I am a teacher",
+       "Yo soy profesor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "pos": 2,
+   "meta": {
+    "title": "Rookie - Everyday",
+    "description": "Animals, colors, numbers and family",
+    "theme_color": "#1cb0f6",
+    "guidebook_md": "Animals, colors, numbers and family"
+   },
+   "skills": [
+    {
+     "slug": "animals",
+     "pos": 1,
+     "title": "Animals",
+     "icon": "star",
+     "concepts": [
+      {
+       "lemma": "el perro",
+       "translation": "the dog",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el gato",
+       "translation": "the cat",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el pájaro",
+       "translation": "the bird",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el caballo",
+       "translation": "the horse",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la vaca",
+       "translation": "the cow",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el pato",
+       "translation": "the duck",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el ratón",
+       "translation": "the mouse",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el oso",
+       "translation": "the bear",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "The dog eats bread",
+       "El perro come pan"
+      ],
+      [
+       "The cat drinks milk",
+       "El gato bebe leche"
+      ],
+      [
+       "The bird drinks water",
+       "El pájaro bebe agua"
+      ],
+      [
+       "The horse eats an apple",
+       "El caballo come una manzana"
+      ],
+      [
+       "The duck eats bread",
+       "El pato come pan"
+      ],
+      [
+       "The bear drinks water",
+       "El oso bebe agua"
+      ]
+     ]
+    },
+    {
+     "slug": "colors",
+     "pos": 2,
+     "title": "Colors",
+     "icon": "star",
+     "concepts": [
+      {
+       "lemma": "rojo",
+       "translation": "red",
+       "pos": "noun"
+      },
+      {
+       "lemma": "azul",
+       "translation": "blue",
+       "pos": "noun"
+      },
+      {
+       "lemma": "verde",
+       "translation": "green",
+       "pos": "noun"
+      },
+      {
+       "lemma": "amarillo",
+       "translation": "yellow",
+       "pos": "noun"
+      },
+      {
+       "lemma": "negro",
+       "translation": "black",
+       "pos": "noun"
+      },
+      {
+       "lemma": "blanco",
+       "translation": "white",
+       "pos": "noun"
+      },
+      {
+       "lemma": "gris",
+       "translation": "gray",
+       "pos": "noun"
+      },
+      {
+       "lemma": "marrón",
+       "translation": "brown",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "The dog is black",
+       "El perro es negro"
+      ],
+      [
+       "The cat is white",
+       "El gato es blanco"
+      ],
+      [
+       "The bird is blue",
+       "El pájaro es azul"
+      ],
+      [
+       "The duck is yellow",
+       "El pato es amarillo"
+      ],
+      [
+       "The mouse is gray",
+       "El ratón es gris"
+      ],
+      [
+       "The bear is brown",
+       "El oso es marrón"
+      ]
+     ]
+    },
+    {
+     "slug": "numbers",
+     "pos": 3,
+     "title": "Numbers",
+     "icon": "star",
+     "concepts": [
+      {
+       "lemma": "uno",
+       "translation": "one",
+       "pos": "noun"
+      },
+      {
+       "lemma": "dos",
+       "translation": "two",
+       "pos": "noun"
+      },
+      {
+       "lemma": "tres",
+       "translation": "three",
+       "pos": "noun"
+      },
+      {
+       "lemma": "cuatro",
+       "translation": "four",
+       "pos": "noun"
+      },
+      {
+       "lemma": "cinco",
+       "translation": "five",
+       "pos": "noun"
+      },
+      {
+       "lemma": "seis",
+       "translation": "six",
+       "pos": "noun"
+      },
+      {
+       "lemma": "diez",
+       "translation": "ten",
+       "pos": "noun"
+      },
+      {
+       "lemma": "veinte",
+       "translation": "twenty",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "I have two dogs",
+       "Tengo dos perros"
+      ],
+      [
+       "I have three cats",
+       "Tengo tres gatos"
+      ],
+      [
+       "I have four ducks",
+       "Tengo cuatro patos"
+      ],
+      [
+       "I have five cows",
+       "Tengo cinco vacas"
+      ],
+      [
+       "I have six birds",
+       "Tengo seis pájaros"
+      ],
+      [
+       "I have ten horses",
+       "Tengo diez caballos"
+      ]
+     ]
+    },
+    {
+     "slug": "family",
+     "pos": 4,
+     "title": "Family",
+     "icon": "star",
+     "concepts": [
+      {
+       "lemma": "la madre",
+       "translation": "the mother",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el padre",
+       "translation": "the father",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el hermano",
+       "translation": "the brother",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la hermana",
+       "translation": "the sister",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el hijo",
+       "translation": "the son",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la hija",
+       "translation": "the daughter",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el abuelo",
+       "translation": "the grandfather",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la abuela",
+       "translation": "the grandmother",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "My mother drinks water",
+       "Mi madre bebe agua"
+      ],
+      [
+       "My father eats bread",
+       "Mi padre come pan"
+      ],
+      [
+       "My brother has a dog",
+       "Mi hermano tiene un perro"
+      ],
+      [
+       "My sister has a cat",
+       "Mi hermana tiene un gato"
+      ],
+      [
+       "My grandfather has a horse",
+       "Mi abuelo tiene un caballo"
+      ],
+      [
+       "My grandmother drinks milk",
+       "Mi abuela bebe leche"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "pos": 3,
+   "meta": {
+    "title": "Traveller",
+    "description": "Places, transport, ordering and time",
+    "theme_color": "#ce82ff",
+    "guidebook_md": "Places, transport, ordering and time"
+   },
+   "skills": [
+    {
+     "slug": "places",
+     "pos": 1,
+     "title": "Places",
+     "icon": "star",
+     "concepts": [
+      {
+       "lemma": "la casa",
+       "translation": "the house",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la escuela",
+       "translation": "the school",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el hotel",
+       "translation": "the hotel",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el banco",
+       "translation": "the bank",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el parque",
+       "translation": "the park",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la playa",
+       "translation": "the beach",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la tienda",
+       "translation": "the store",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el museo",
+       "translation": "the museum",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "Where is the hotel",
+       "Dónde está el hotel"
+      ],
+      [
+       "Where is the bank",
+       "Dónde está el banco"
+      ],
+      [
+       "The museum is here",
+       "El museo está aquí"
+      ],
+      [
+       "The beach is there",
+       "La playa está allí"
+      ],
+      [
+       "My house is white",
+       "Mi casa es blanca"
+      ],
+      [
+       "The store is here",
+       "La tienda está aquí"
+      ]
+     ]
+    },
+    {
+     "slug": "transport",
+     "pos": 2,
+     "title": "Transport",
+     "icon": "star",
+     "concepts": [
+      {
+       "lemma": "el coche",
+       "translation": "the car",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el autobús",
+       "translation": "the bus",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el tren",
+       "translation": "the train",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el avión",
+       "translation": "the plane",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el barco",
+       "translation": "the boat",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la bicicleta",
+       "translation": "the bicycle",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el taxi",
+       "translation": "the taxi",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el metro",
+       "translation": "the subway",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "The car is red",
+       "El coche es rojo"
+      ],
+      [
+       "The train is here",
+       "El tren está aquí"
+      ],
+      [
+       "Where is the bus",
+       "Dónde está el autobús"
+      ],
+      [
+       "I need a taxi",
+       "Necesito un taxi"
+      ],
+      [
+       "My bicycle is green",
+       "Mi bicicleta es verde"
+      ],
+      [
+       "The boat is big",
+       "El barco es grande"
+      ]
+     ]
+    },
+    {
+     "slug": "ordering",
+     "pos": 3,
+     "title": "Ordering",
+     "icon": "star",
+     "concepts": [
+      {
+       "lemma": "el refresco",
+       "translation": "the soda",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el helado",
+       "translation": "the ice cream",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el jugo",
+       "translation": "the juice",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la sopa de pollo",
+       "translation": "the chicken soup",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la cuenta",
+       "translation": "the bill",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la mesa",
+       "translation": "the table",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el menú",
+       "translation": "the menu",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el postre",
+       "translation": "the dessert",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "I would like a coffee please",
+       "Quiero un café por favor"
+      ],
+      [
+       "I would like a tea please",
+       "Quiero un té por favor"
+      ],
+      [
+       "The bill please",
+       "La cuenta por favor"
+      ],
+      [
+       "A table for two",
+       "Una mesa para dos"
+      ],
+      [
+       "The menu please",
+       "El menú por favor"
+      ],
+      [
+       "I would like a juice",
+       "Quiero un jugo"
+      ]
+     ]
+    },
+    {
+     "slug": "time",
+     "pos": 4,
+     "title": "Time",
+     "icon": "star",
+     "concepts": [
+      {
+       "lemma": "hoy",
+       "translation": "today",
+       "pos": "noun"
+      },
+      {
+       "lemma": "mañana",
+       "translation": "tomorrow",
+       "pos": "noun"
+      },
+      {
+       "lemma": "ayer",
+       "translation": "yesterday",
+       "pos": "noun"
+      },
+      {
+       "lemma": "ahora",
+       "translation": "now",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la hora",
+       "translation": "the hour",
+       "pos": "noun"
+      },
+      {
+       "lemma": "el día",
+       "translation": "the day",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la semana",
+       "translation": "the week",
+       "pos": "noun"
+      },
+      {
+       "lemma": "la noche",
+       "translation": "the night",
+       "pos": "noun"
+      }
+     ],
+     "sentences": [
+      [
+       "What time is it",
+       "Qué hora es"
+      ],
+      [
+       "Today is a good day",
+       "Hoy es un buen día"
+      ],
+      [
+       "The train leaves now",
+       "El tren sale ahora"
+      ],
+      [
+       "I arrive tomorrow",
+       "Llego mañana"
+      ],
+      [
+       "Good night",
+       "Buenas noches"
+      ],
+      [
+       "See you tomorrow",
+       "Hasta mañana"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

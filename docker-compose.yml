@@ -1,0 +1,24 @@
+# docker compose up --build  ->  http://localhost:3000
+services:
+  api:
+    build: ./backend
+    environment:
+      DEV_TOOLS: ${DEV_TOOLS:-1}          # demo mode: time machine and profile switcher
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://generativelanguage.googleapis.com/v1beta/openai/}
+      LLM_MODEL: ${LLM_MODEL:-gemini-3.8-flash}
+      HEART_REGEN_SECONDS: ${HEART_REGEN_SECONDS:-14400}
+      SESSION_SECRET: ${SESSION_SECRET:-change-me}
+      CORS_ORIGINS: http://localhost:3000
+    volumes:
+      - lingoleap-data:/data              # SQLite lives here; without a volume progress is lost on restart
+    ports: ["8000:8000"]
+  web:
+    build:
+      context: ./frontend
+      args:
+        API_URL: http://api:8000
+    depends_on: [api]
+    ports: ["3000:3000"]
+volumes:
+  lingoleap-data:

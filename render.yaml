@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: lingoleap-api
+    runtime: docker
+    rootDir: backend
+    plan: free          # no disk: progress resets on restart. For persistence use a paid plan with a disk at /data
+    healthCheckPath: /health
+    envVars:
+      - key: DEV_TOOLS
+        value: "0"
+      - key: AUTH_REQUIRED
+        value: "1"
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: CORS_ORIGINS
+        value: https://CHANGE-ME.vercel.app   # your Vercel address; the app itself calls /api on its own origin
+      - key: HEART_REGEN_SECONDS
+        value: "300"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: LLM_API_KEY
+        sync: false
+      - key: APP_URL
+        value: https://CHANGE-ME.vercel.app   # same Vercel address as CORS_ORIGINS: password-reset links use it
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: MAIL_FROM
+        sync: false
+      - key: DEMO_ACCOUNT
+        value: "1"                            # shared evaluator login, shown on the login screen and re-created on every boot
+      - key: DEMO_PASSWORD
+        value: demo1234                       # public on purpose; change it here if you like
+      - key: REPO_URL
+        sync: false                           # your GitHub README link, shown on the login screen

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#58CC02">
+  <title>LingoLeap is offline</title>
+  <style>
+    body { margin:0; min-height:100dvh; display:grid; place-items:center; padding:24px; text-align:center; font-family:system-ui,sans-serif; color:#4b4b4b; background:#fff; }
+    @media (prefers-color-scheme: dark) { body { color:#dce6ec; background:#131f24; } }
+    h1 { font-size:28px; margin:16px 0 8px; }
+    p { margin:0 0 20px; color:#777; }
+    button { font:inherit; font-weight:800; letter-spacing:.8px; text-transform:uppercase; color:#fff; background:#58cc02; border:0; border-radius:16px; padding:13px 28px; box-shadow:0 4px 0 #58a700; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/icons/icon-192.png" alt="" width="96" height="96">
+    <h1>You are offline</h1>
+    <p>Lessons are checked on the server, so LingoLeap needs a connection. Your progress is safe.</p>
+    <button type="button" onclick="location.reload()">Try again</button>
+  </main>
+</body>
+</html>
